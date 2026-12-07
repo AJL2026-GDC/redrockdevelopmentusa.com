@@ -1,2 +1,1 @@
-# redrockdevelopmentusa.com
-Red Rock Development website
+Red Rock Development website (redrockdevelopmentusa.com). Static site served by GitHub Pages.
